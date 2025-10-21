@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>New Tab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="container">
+    <div>
+      <div id="time" class="time">00:00</div>
+      <div id="date" class="date">Loading date...</div>
+    </div>
+
+    <div class="breadcrumbs" id="crumbs"></div>
+
+    <div class="shortcuts" id="grid" aria-live="polite"></div>
+
+    <div class="footer">Press keys to navigate shortcuts. Backspace/Escape to go up levels.</div>
+  </div>
+
+  <script id="rawtxt" type="text/plain">
+Link Name Key
+https://www.instagram.com/ Instagram i
+https://web.whatsapp.com/ WhatsApp w
+https://chatgpt.com/ ChatGPT c
+https://gemini.google.com/ Gemini g
+https://mail.google.com/ Gmail m
+https://drive.google.com/ Drive d
+https://university.edu/courses Courses s
+|---> https://university.edu/courses Course1 1
+|---> |---> https://university.edu/course1/resources Resources r
+|---> |---> https://university.edu/course1/evaluation Evaluation e
+|---> https://university.edu/courses Course2 2
+</script>
+
+  <script src="script.js"></script>
+</body>
+</html>
