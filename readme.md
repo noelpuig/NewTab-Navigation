@@ -5,10 +5,10 @@ A sleek, keyboard-driven new tab page that displays time, wallpaper background, 
 ## Screenshots
 
 ### Main Interface
-![Main Screen](https://i.ibb.co/GQVFHZpz/image.png)
+<img width="2256" height="1422" alt="image" src="https://github.com/user-attachments/assets/5e3560be-5d12-4f9a-bf2c-2602601e917f" />
 
 ### Redirect Screen
-![Redirect Message](https://i.ibb.co/pBFMcm6c/image.png)
+<img width="2256" height="1421" alt="image" src="https://github.com/user-attachments/assets/5c6865f1-fc5e-49bc-a9de-e4fe38c4554c" />
 
 ## Features
 
